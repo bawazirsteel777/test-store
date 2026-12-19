@@ -78,65 +78,65 @@
   --elevate-1: rgba(0, 0, 0, 0.03);
   --elevate-2: rgba(0, 0, 0, 0.08);
 
-  --background: 36 22% 93%;
+  --background: 42 22% 95%;
 
-  --foreground: 215 32% 13%;
+  --foreground: 0 0% 8%;
 
-  --border: 30 12% 80%;
+  --border: 42 14% 83%;
 
-  --card: 38 28% 97%;
+  --card: 44 26% 98%;
 
-  --card-foreground: 215 32% 13%;
+  --card-foreground: 0 0% 8%;
 
-  --card-border: 30 12% 82%;
+  --card-border: 42 14% 84%;
 
-  --sidebar: 215 32% 13%;
+  --sidebar: 220 14% 8%;
 
-  --sidebar-foreground: 36 22% 93%;
+  --sidebar-foreground: 42 22% 94%;
 
-  --sidebar-border: 215 20% 25%;
+  --sidebar-border: 220 10% 20%;
 
-  --sidebar-primary: 11 74% 46%;
+  --sidebar-primary: 46 56% 45%;
 
-  --sidebar-primary-foreground: 36 30% 96%;
+  --sidebar-primary-foreground: 0 0% 7%;
 
-  --sidebar-accent: 205 18% 72%;
+  --sidebar-accent: 44 20% 78%;
 
-  --sidebar-accent-foreground: 215 32% 13%;
+  --sidebar-accent-foreground: 0 0% 8%;
 
-  --sidebar-ring: 11 74% 46%;
+  --sidebar-ring: 46 56% 45%;
 
-  --popover: 38 28% 97%;
+  --popover: 44 26% 98%;
 
-  --popover-foreground: 215 32% 13%;
+  --popover-foreground: 0 0% 8%;
 
-  --popover-border: 30 12% 80%;
+  --popover-border: 42 14% 83%;
 
-  --primary: 11 74% 46%;
+  --primary: 46 56% 45%;
 
-  --primary-foreground: 36 30% 96%;
+  --primary-foreground: 0 0% 7%;
 
-  --secondary: 215 32% 13%;
+  --secondary: 220 14% 8%;
 
-  --secondary-foreground: 36 22% 93%;
+  --secondary-foreground: 42 22% 94%;
 
-  --muted: 34 16% 88%;
+  --muted: 42 16% 89%;
 
-  --muted-foreground: 215 12% 38%;
+  --muted-foreground: 30 8% 36%;
 
-  --accent: 205 22% 78%;
+  --accent: 44 26% 84%;
 
-  --accent-foreground: 215 32% 13%;
+  --accent-foreground: 0 0% 8%;
 
   --destructive: 0 70% 45%;
 
   --destructive-foreground: 36 30% 96%;
 
-  --input: 30 12% 76%;
-  --ring: 11 74% 46%;
-  --chart-1: 11 74% 46%;
-  --chart-2: 215 32% 13%;
-  --chart-3: 205 22% 60%;
+  --input: 42 14% 78%;
+  --ring: 46 56% 45%;
+  --chart-1: 46 56% 45%;
+  --chart-2: 220 14% 8%;
+  --chart-3: 44 24% 62%;
   --chart-4: 38 60% 55%;
   --chart-5: 160 20% 40%;
 
@@ -227,66 +227,66 @@
   --elevate-1: rgba(255, 255, 255, 0.04);
   --elevate-2: rgba(255, 255, 255, 0.09);
 
-  --background: 36 22% 93%;
+  --background: 42 22% 95%;
 
-  --foreground: 215 32% 13%;
+  --foreground: 0 0% 8%;
 
-  --border: 30 12% 80%;
+  --border: 42 14% 83%;
 
-  --card: 38 28% 97%;
+  --card: 44 26% 98%;
 
-  --card-foreground: 215 32% 13%;
+  --card-foreground: 0 0% 8%;
 
-  --card-border: 30 12% 82%;
+  --card-border: 42 14% 84%;
 
-  --sidebar: 215 32% 13%;
+  --sidebar: 220 14% 8%;
 
-  --sidebar-foreground: 36 22% 93%;
+  --sidebar-foreground: 42 22% 94%;
 
-  --sidebar-border: 215 20% 25%;
+  --sidebar-border: 220 10% 20%;
 
-  --sidebar-primary: 11 74% 46%;
+  --sidebar-primary: 46 56% 45%;
 
-  --sidebar-primary-foreground: 36 30% 96%;
+  --sidebar-primary-foreground: 0 0% 7%;
 
-  --sidebar-accent: 205 18% 72%;
+  --sidebar-accent: 44 20% 78%;
 
-  --sidebar-accent-foreground: 215 32% 13%;
+  --sidebar-accent-foreground: 0 0% 8%;
 
-  --sidebar-ring: 11 74% 46%;
+  --sidebar-ring: 46 56% 45%;
 
-  --popover: 38 28% 97%;
+  --popover: 44 26% 98%;
 
-  --popover-foreground: 215 32% 13%;
+  --popover-foreground: 0 0% 8%;
 
-  --popover-border: 30 12% 80%;
+  --popover-border: 42 14% 83%;
 
-  --primary: 11 74% 46%;
+  --primary: 46 56% 45%;
 
-  --primary-foreground: 36 30% 96%;
+  --primary-foreground: 0 0% 7%;
 
-  --secondary: 215 32% 13%;
+  --secondary: 220 14% 8%;
 
-  --secondary-foreground: 36 22% 93%;
+  --secondary-foreground: 42 22% 94%;
 
-  --muted: 34 16% 88%;
+  --muted: 42 16% 89%;
 
-  --muted-foreground: 215 12% 38%;
+  --muted-foreground: 30 8% 36%;
 
-  --accent: 205 22% 78%;
+  --accent: 44 26% 84%;
 
-  --accent-foreground: 215 32% 13%;
+  --accent-foreground: 0 0% 8%;
 
   --destructive: 0 70% 45%;
 
   --destructive-foreground: 36 30% 96%;
 
   /* Used as the border around inputs. Dark mode: Should be a border that is light enough to have high contrast when rendered on a --card background. More contrast than standard --border */
-  --input: 30 12% 76%;
-  --ring: 11 74% 46%;
-  --chart-1: 11 74% 46%;
-  --chart-2: 215 32% 13%;
-  --chart-3: 205 22% 60%;
+  --input: 42 14% 78%;
+  --ring: 46 56% 45%;
+  --chart-1: 46 56% 45%;
+  --chart-2: 220 14% 8%;
+  --chart-3: 44 24% 62%;
   --chart-4: 38 60% 55%;
   --chart-5: 160 20% 40%;
 

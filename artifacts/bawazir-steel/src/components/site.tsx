@@ -23,14 +23,31 @@ const nav = [
 ];
 
 export function Logo({ light = false }: { light?: boolean }) {
+  const logoSrc = `${import.meta.env.BASE_URL}images/bawazir-logo.jpg`;
   return (
     <Link href="/" className="flex items-center gap-3" data-testid="link-logo">
-      <span className="relative grid h-10 w-10 place-items-center bg-primary text-primary-foreground">
-        <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M3 3h18v4h-7v10h7v4H3v-4h7V7H3z" /></svg>
-      </span>
-      <span className="leading-none">
-        <span className={`font-display block text-xl font-bold ${light ? "text-background" : "text-foreground"}`}>باوزير للحديد</span>
-        <span className={`block text-[10px] tracking-[0.25em] mt-1 ${light ? "text-background/60" : "text-muted-foreground"}`}>BAWAZIR STEEL · EST. 2012</span>
+      {light ? (
+        <span className="inline-flex items-center bg-white px-3 py-1.5 border border-primary/40 shadow-sm">
+          <img
+            src={logoSrc}
+            alt="شعار باوزير للحديد"
+            className="h-12 w-auto object-contain"
+          />
+        </span>
+      ) : (
+        <img
+          src={logoSrc}
+          alt="شعار باوزير للحديد"
+          className="h-12 sm:h-14 w-auto object-contain mix-blend-multiply"
+        />
+      )}
+      <span className="hidden lg:block border-r border-current/15 pr-3 leading-tight">
+        <span className={`block text-xs font-semibold ${light ? "text-secondary-foreground/90" : "text-foreground/85"}`}>
+          شركة الصفيح المعدني لمواد البناء
+        </span>
+        <span className={`block font-num text-[10px] tracking-[0.2em] mt-0.5 ${light ? "text-primary" : "text-muted-foreground"}`}>
+          BAWAZER STEEL · EST. 2012
+        </span>
       </span>
     </Link>
   );
@@ -40,7 +57,9 @@ function Header() {
   const [loc] = useLocation();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  useEffect(() => setOpen(false), [loc]);
+  useEffect(() => {
+    setOpen(false);
+  }, [loc]);
   useEffect(() => {
     const f = () => setScrolled(window.scrollY > 20);
     f();
@@ -154,7 +173,9 @@ function FloatingWhatsApp() {
 
 export function Layout({ children }: { children: ReactNode }) {
   const [loc] = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [loc]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [loc]);
   return (
     <div className="flex min-h-[100dvh] flex-col">
       <Header />
