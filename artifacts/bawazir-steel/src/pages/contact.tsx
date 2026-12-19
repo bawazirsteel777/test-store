@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Phone, Mail, MapPin, Clock, Plus, Trash2 } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { products, img, waLink, PHONE, EMAIL, HOURS } from "@/data/products";
-import { PageHero, Reveal, socials } from "@/components/site";
+import { PageHero, Reveal, socials, SocialCardsSection } from "@/components/site";
 
 type Line = { slug: string; variant: number; qty: string };
 
@@ -94,6 +94,7 @@ export default function Contact() {
           </Reveal>
         </div>
       </section>
+      <SocialCardsSection code="SOCIAL" />
     </>
   );
 }

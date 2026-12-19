@@ -1,18 +1,20 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useLocation } from "wouter";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Phone, Mail, MapPin, Clock } from "lucide-react";
-import { SiWhatsapp, SiInstagram, SiX, SiSnapchat, SiYoutube } from "react-icons/si";
+import { Menu, X, Phone, Mail, MapPin, Clock, ArrowUpLeft } from "lucide-react";
+import { SiWhatsapp, SiInstagram, SiX, SiSnapchat, SiYoutube, SiTiktok, SiFacebook } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
 import { waLink, PHONE, EMAIL, HOURS, categories } from "@/data/products";
 
 export const socials = [
-  { name: "واتساب", href: waLink(), Icon: SiWhatsapp },
-  { name: "إنستغرام", href: "https://instagram.com/bawazirsteel", Icon: SiInstagram },
-  { name: "إكس", href: "https://x.com/bawazirsteel", Icon: SiX },
-  { name: "لينكدإن", href: "https://linkedin.com/company/bawazirsteel", Icon: FaLinkedinIn },
-  { name: "سناب شات", href: "https://snapchat.com/add/bawazirsteel", Icon: SiSnapchat },
-  { name: "يوتيوب", href: "https://youtube.com/@bawazirsteel", Icon: SiYoutube },
+  { name: "واتساب", handle: "+966 56 653 0299", desc: "تواصل فوري وطلبات عروض الأسعار", href: waLink("السلام عليكم، أرغب في التواصل مع باوزير للحديد"), Icon: SiWhatsapp },
+  { name: "إنستغرام", handle: "@bawazirsteel", desc: "صور المنتجات وأعمال القص والتشكيل", href: "https://instagram.com/bawazirsteel", Icon: SiInstagram },
+  { name: "تيك توك", handle: "@bawazirsteel", desc: "مقاطع خطوط الإنتاج والمكائن اليومية", href: "https://tiktok.com/@bawazirsteel", Icon: SiTiktok },
+  { name: "سناب شات", handle: "@bawazirsteel", desc: "تغطيات مباشرة من المستودع والورشة", href: "https://snapchat.com/add/bawazirsteel", Icon: SiSnapchat },
+  { name: "إكس", handle: "@bawazirsteel", desc: "آخر الأخبار والعروض للمقاولين", href: "https://x.com/bawazirsteel", Icon: SiX },
+  { name: "فيسبوك", handle: "bawazirsteel", desc: "الصفحة الرسمية وأحدث التحديثات", href: "https://facebook.com/bawazirsteel", Icon: SiFacebook },
+  { name: "لينكدإن", handle: "bawazirsteel", desc: "توريدات المشاريع وشراكات الأعمال", href: "https://linkedin.com/company/bawazirsteel", Icon: FaLinkedinIn },
+  { name: "يوتيوب", handle: "@bawazirsteel", desc: "فيديوهات المكائن وعمليات التصنيع", href: "https://youtube.com/@bawazirsteel", Icon: SiYoutube },
 ];
 
 const nav = [
@@ -200,6 +202,51 @@ export function SectionLabel({ code, children }: { code: string; children: React
     <div className="mb-4 flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-primary">
       <span className="font-num">{code}</span><span className="h-px w-10 bg-primary" /><span>{children}</span>
     </div>
+  );
+}
+
+export function SocialCardsSection({ code = "05" }: { code?: string }) {
+  return (
+    <section className="border-t border-border bg-card py-20" id="social-channels">
+      <div className="mx-auto max-w-7xl px-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <SectionLabel code={code}>التواصل الاجتماعي</SectionLabel>
+            <h2 className="font-display text-3xl md:text-4xl font-bold">تابعنا وتواصل معنا عبر منصاتنا</h2>
+          </div>
+          <p className="max-w-md text-sm leading-7 text-muted-foreground">
+            اختر المنصة الأنسب لك للاطلاع على جديد المنتجات وأعمال القص والتشكيل أو التواصل المباشر مع فريق المبيعات.
+          </p>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {socials.map(({ name, handle, desc, href, Icon }) => (
+            <a
+              key={name}
+              href={href}
+              target="_blank"
+              rel="noreferrer"
+              data-testid={`card-social-${name}`}
+              className="group flex h-full flex-col justify-between border border-border bg-background p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary hover:shadow-md"
+            >
+              <div>
+                <div className="flex items-center justify-between">
+                  <span className="grid h-12 w-12 place-items-center bg-secondary text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                    <Icon className="h-5 w-5" />
+                  </span>
+                  <ArrowUpLeft className="h-4 w-4 text-muted-foreground transition-transform duration-300 group-hover:-translate-x-1 group-hover:-translate-y-1 group-hover:text-primary" />
+                </div>
+                <h3 className="font-display mt-5 text-lg font-bold">{name}</h3>
+                <div className="font-num mt-1 text-xs font-semibold text-primary">{handle}</div>
+              </div>
+              <p className="mt-4 border-t border-border/70 pt-3 text-xs leading-6 text-muted-foreground">
+                {desc}
+              </p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 

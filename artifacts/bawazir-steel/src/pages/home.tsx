@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowLeft, MapPin, Clock, Scissors, Ruler, Waves, CircleDot, Split, RotateCw } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { categories, products, workshopServices, HOURS, img, waLink, PHONE } from "@/data/products";
-import { Reveal, SectionLabel, socials } from "@/components/site";
+import { Reveal, SectionLabel, socials, SocialCardsSection } from "@/components/site";
 import { ProductCard } from "@/components/product-card";
 
 const serviceIcons = [Scissors, Ruler, Waves, CircleDot, Split, RotateCw];
@@ -196,6 +196,9 @@ export default function Home() {
           </Reveal>
         </div>
       </section>
+
+      {/* SOCIAL CHANNELS */}
+      <SocialCardsSection code="05" />
 
       {/* CTA */}
       <section className="bg-primary text-primary-foreground">
