@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "باوزير للحديد — كتالوج المنتجات"
+description = "موقع كتالوج عربي حديث مستوحى من باوزير للحديد لعرض منتجات الحديد والصلب ومواد البناء المعدنية بصفحات تفصيلية للمنتجات والمواصفات الفنية وروابط تواصل مباشرة عبر واتساب ومنصات التواصل الاجتماعي."
+version = "1.0.0"
+id = "artifacts/bawazir-steel"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23816
+
+[services.development]
+run = "pnpm --filter @workspace/bawazir-steel run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bawazir-steel", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bawazir-steel/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23816"
+BASE_PATH = "/"
